@@ -1,0 +1,14 @@
+{
+  "name": "arcane-skills",
+  "description": "The official Arcane CLI skill for managing Docker through Arcane.",
+  "owner": {
+    "name": "Arcane"
+  },
+  "plugins": [
+    {
+      "name": "arcane",
+      "description": "Use arcane-cli to manage Arcane containers, Compose projects, images, and volumes.",
+      "source": "./"
+    }
+  ]
+}

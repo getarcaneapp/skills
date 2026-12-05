@@ -1,0 +1,20 @@
+{
+  "name": "arcane-skills",
+  "interface": {
+    "displayName": "Arcane Skills"
+  },
+  "plugins": [
+    {
+      "name": "arcane",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

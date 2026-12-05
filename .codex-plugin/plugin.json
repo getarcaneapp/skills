@@ -1,0 +1,35 @@
+{
+  "name": "arcane",
+  "version": "1.0.0",
+  "description": "Use arcane-cli to manage Arcane containers, Compose projects, images, and volumes.",
+  "author": {
+    "name": "Arcane"
+  },
+  "homepage": "https://getarcane.app",
+  "repository": "https://github.com/getarcaneapp/skills",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "arcane",
+    "docker",
+    "compose",
+    "containers",
+    "self-hosted",
+    "cli"
+  ],
+  "skills": "./arcane-cli/",
+  "interface": {
+    "displayName": "Arcane",
+    "shortDescription": "Manage Docker through the Arcane CLI",
+    "longDescription": "The official Arcane CLI skill explains how to inspect and manage containers, Compose projects, images, volumes, and remote environments with arcane-cli. It includes guidance on configuration, permissions, and backups.",
+    "developerName": "Arcane",
+    "category": "Developer Tools",
+    "websiteURL": "https://getarcane.app",
+    "supportURL": "https://github.com/getarcaneapp/skills/issues",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Check which Arcane projects need updates",
+      "Show me how to back up an Arcane volume"
+    ]
+  }
+}
