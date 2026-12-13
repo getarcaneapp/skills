@@ -1,0 +1,22 @@
+{
+  "name": "arcane",
+  "version": "1.0.0",
+  "description": "Use arcane-cli to manage Arcane containers, Compose projects, images, and volumes.",
+  "author": {
+    "name": "Arcane"
+  },
+  "homepage": "https://getarcane.app",
+  "repository": "https://github.com/getarcaneapp/skills",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "arcane",
+    "docker",
+    "compose",
+    "containers",
+    "self-hosted",
+    "cli"
+  ],
+  "skills": [
+    "./arcane-cli/"
+  ]
+}
